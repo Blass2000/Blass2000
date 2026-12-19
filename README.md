@@ -58,8 +58,8 @@ An independent, hands-on engineering initiative that complements my program lead
 | SENTINEL | AI evaluation and regression testing | Planned |
 | NEXUS | Multi-model AI gateway and routing | Planned |
 | AEGIS | AI governance and audit intelligence | Planned |
-| FORGE | AI-native software development lifecycle | Planned |
-| PRISM | AI FinOps and inference optimization | Planned |
+| [FORGE](https://github.com/Blass2000/forge-ai-sdlc) | AI-native software development lifecycle | Python prototype published |
+| [PRISM](https://github.com/Blass2000/prism-ai-finops) | AI FinOps and inference optimization | Python prototype published |
 
 Projects will evolve through specifications, incremental implementations, automated tests and meaningful releases. Planned projects are research directions, not completed products.
 
