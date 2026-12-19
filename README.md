@@ -1,6 +1,6 @@
-<h1 align="center">Waynewright Solomon</h1>
-<h3 align="center">Enterprise AI · Agentic Systems · Engineering Leadership</h3>
-<p align="center">Bridging technology strategy, software engineering and enterprise AI delivery.</p>
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Waynewright Solomon — Enterprise AI, Agentic Systems and Engineering Leadership. Bridging technology strategy, software engineering and enterprise AI delivery.">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Agentic_AI-2563eb" alt="Agentic AI">
