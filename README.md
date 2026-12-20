@@ -54,7 +54,7 @@ An independent, hands-on engineering initiative that complements my program lead
 
 | Project | Engineering focus | Status |
 | --- | --- | --- |
-| [ATLAS](https://github.com/Blass2000/atlas-ai-agent) | Agentic project and portfolio intelligence | Foundation — in development |
+| [ATLAS](https://github.com/Blass2000/atlas-ai-agent) | Agentic project and portfolio intelligence | Risk intelligence prototype published |
 | SENTINEL | AI evaluation and regression testing | Planned |
 | NEXUS | Multi-model AI gateway and routing | Planned |
 | AEGIS | AI governance and audit intelligence | Planned |
